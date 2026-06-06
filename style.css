@@ -1,0 +1,157 @@
+* {
+     margin: 0; padding: 0; box-sizing: border-box; 
+}
+body { 
+    font-family: 'Montserrat', sans-serif; background: #000; color: #fff; scroll-behavior: smooth;
+ }
+ .logo {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900; 
+    font-size: 32px;
+    text-transform: uppercase; 
+    letter-spacing: -1.5px;    
+    line-height: 1;
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #000;
+    position: sticky;
+    top: 0; z-index: 100;
+}
+.nav-links {
+     display: flex; list-style: none; gap: 25px; 
+
+}
+.nav-links a {
+     color: #fff; text-decoration: none; font-size: 13px; letter-spacing: 1px; 
+}
+.nav-links a:hover {
+     color: #9c0034; 
+
+    
+}
+.hero { 
+    position: relative; height: 70vh; overflow: hidden; 
+}
+.hero-overlay {
+    position: absolute; top: 50%; left: 50%;
+    transform: translate(-50%, -50%); text-align: center;
+}
+.container { 
+    max-width: 1100px; margin: auto; padding: 50px 20px;
+}
+.section {
+     margin-bottom: 80px; 
+}
+.section-title { 
+    margin-bottom: 30px; font-size: 2rem; border-left: 4px solid #ff0055; padding-left: 15px; 
+}
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+.news-card { 
+    background: #111; border-radius: 8px; overflow: hidden; 
+}
+.news-card img {
+     width: 100%; height: 200px; object-fit: cover; 
+}
+.news-info {
+     padding: 20px; 
+}
+.album-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    transition: all 0.3s ease;
+}
+.album-item img {
+     width: 100%; aspect-ratio: 1/1; object-fit: cover; margin-bottom: 10px; 
+}
+.tour-list {
+     display: flex; flex-direction: column; gap: 15px; 
+}
+.tour-row {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px; background: #111; border-radius: 5px;
+}
+.btn-ticket {
+     padding: 10px 20px; background: #fff; color: #000; text-decoration: none; font-weight: bold; 
+}
+.sold {
+    background: #333; color: #777; pointer-events: none; 
+}
+.survival-kit-container {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+        }
+
+        .sk-header {
+            text-align: center;
+            border-bottom: 2px solid #ff4d6d;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .sk-header h2 {
+            color: #333;
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .sk-header span {
+            color: #ff4d6d;
+        }
+
+        .sk-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .sk-item {
+            background-color: #fff5f7;
+            padding: 15px;
+            border-radius: 10px;
+            transition: transform 0.2s;
+        }
+
+        .sk-item:hover {
+            transform: translateY(-3px);
+        }
+
+        .sk-item h3 {
+            margin: 0 0 8px 0;
+            font-size: 16px;
+            color: #ff4d6d;
+            display: flex;
+            align-items: center;
+        }
+
+        .sk-item p {
+            margin: 0;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        @media (max-width: 480px) {
+            .sk-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        

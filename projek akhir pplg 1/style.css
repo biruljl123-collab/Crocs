@@ -1,0 +1,313 @@
+        body {
+        font-family: 'Fredoka One', cursive; 
+        background-color: #F2E2CC;
+        color: #493628;
+        }
+
+        .text-warna-1 {
+            color: #8A5F41; 
+        }
+
+        .text-warna-2 {
+            color: #D7C097; 
+        }
+
+        :root {
+        --primary-color: #A08963; 
+        }
+
+        .navbar {
+        padding: 15px 0;
+        transition: all 0.3s ease;
+        }
+
+        .navbar-brand img {
+        border-radius: 8px; 
+        }
+
+        .nav-link {
+        font-weight: 500;
+        color: #333 !important;
+        margin: 0 10px;
+        transition: color 0.2s ease-in-out;
+        }
+
+        .nav-link:hover {
+        color: var(--primary-color) !important;
+        }
+
+        .nav-link::after {
+        content: '';
+        display: block;
+        width: 0;
+        height: 2px;
+        background: var(--primary-color);
+        transition: width .3s;
+        }
+
+        .nav-link:hover::after {
+        width: 100%;
+        }
+
+        .cart-badge {
+        font-size: 0.65rem;
+        position: absolute;
+        top: 5px;
+        right: 0;
+        }
+
+        @media (max-width: 991px) {
+        .nav-link::after { display: none; }
+        .nav-item { padding: 10px 0; text-align: center; }
+        }
+
+        .fw-bold:hover {
+        display: inline-block;
+        animation: wobble 0.5s ease infinite;
+        }
+
+        @keyframes wobble {
+        0% { transform: rotate(0deg); }
+        25% { transform: rotate(5deg); }
+        75% { transform: rotate(-5deg); }
+        100% { transform: rotate(0deg); }
+        }
+
+        @keyframes floating {
+        0% { transform: translate(0, 0px); }
+        50% { transform: translate(0, -15px); }
+        100% { transform: translate(0, 0px); }
+        }
+
+        .animasi-float {
+        animation: floating 2s ease-in-out infinite;
+        }
+
+        .product-container {
+            padding: 50px 10%;
+            background-color: #f5eadc; 
+        }
+
+
+        .section-title {
+            font-size: 2rem;
+            color: #5d4037;
+            margin-bottom: 30px;
+            font-family: 'Arial', sans-serif; 
+        }
+            
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--warna-coklat) !important;
+        }
+        .btn-login-nav {
+            border: 2px solid var(--warna-coklat);
+            color: var(--warna-coklat);
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .btn-login-nav:hover {
+            background-color: var(--warna-coklat);
+            color: white;
+        }
+
+        .section-padding {
+            padding: 60px 0;
+        }
+      
+        .product-card {
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        }
+        .product-img-wrapper {
+            position: relative;
+            overflow: hidden;
+            border-top-left-radius: 12px;
+            border-top-right-radius: 12px;
+            height: 220px;
+            background-color: #eaeaea;
+        }
+        .product-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .product-card:hover .product-img-wrapper img {
+            transform: scale(1.08);
+        }
+        .product-category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #888;
+            letter-spacing: 0.5px;
+        }
+        .product-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #2c3e50;
+            margin: 5px 0 10px 0;
+            display: -webkit-box;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            height: 2.6rem;
+        }
+        .product-price {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--warna-coklat);
+        }
+        
+        .btn-cart {
+            background-color: var(--warna-coklat);
+            color: white;
+            border: none;
+            transition: background 0.2s, transform 0.2s;
+        }
+        .btn-cart:hover {
+            background-color: var(--warna-coklat-hover);
+            color: white;
+            transform: scale(1.02);
+        }
+
+        .review-card {
+            border: none;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 25px;
+            height: 100%;
+        }
+        .star-rating {
+            color: #ffc107;
+        }
+        .reviewer-img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .modal-content {
+            border-radius: 16px;
+            border: none;
+        }
+        .btn-login-submit {
+            background-color: var(--warna-coklat);
+            color: white;
+        }
+        .btn-login-submit:hover {
+            background-color: var(--warna-coklat-hover);
+            color: white;
+        }
+        .btn-shop-now {
+        display: inline-block;
+        padding: 12px 32px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #551c1c; 
+        background-color: #b08968; 
+        border-radius: 50px; 
+        text-decoration: none;
+        box-shadow: 0 6px 0 #7f5539; 
+        transition: all 0.2s ease-in-out;
+        font-family: 'Fredoka One', cursive; 
+        
+        }
+
+    .btn-shop-now:hover {
+        background-color: #9c6644; 
+        transform: translateY(-3px);
+        box-shadow: 0 9px 0 #7f5539; 
+    }
+
+    .btn-shop-now:active {
+        transform: translateY(4px); 
+        box-shadow: 0 2px 0 #7f5539; 
+    }
+    
+    body {
+        background-color: #f4ece1; 
+        font-family: 'Quicksand', 'Fredoka One', sans-serif; 
+    }
+
+    .login-card {
+        background-color: #ffffff;
+        padding: 40px;
+        border-radius: 24px; 
+        box-shadow: 0 8px 24px rgba(127, 85, 57, 0.08); 
+        border: 2px solid #e6ccb2;
+        max-width: 400px;
+        width: 100%;
+        margin: 50px auto;
+    }
+
+    .login-card h2 {
+        font-family: 'Fredoka One', sans-serif;
+        color: #7f5539;
+        text-align: center;
+        margin-bottom: 24px;
+        font-size: 28px;
+    }
+
+    .login-card label {
+        color: #9c6644;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+
+    .login-card .form-control {
+        border-radius: 12px; 
+        border: 2px solid #ede0d4;
+        padding: 10px 16px;
+        transition: all 0.2s ease;
+        background-color: #fffdfa;
+    }
+
+
+    .login-card .form-control:focus {
+        border-color: #b08968; 
+        box-shadow: 0 0 0 3px rgba(176, 137, 104, 0.2); 
+        outline: none;
+    }
+
+    .login-card .form-check-input:checked {
+        background-color: #b08968; 
+        border-color: #b08968;
+    }
+
+
+    .login-card .btn-primary {
+        background-color: #b08968; 
+        border: none;
+        color: #ffffff;
+        padding: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        border-radius: 50px; 
+        box-shadow: 0 4px 0 #7f5539; 
+        transition: all 0.15s ease-in-out;
+        cursor: pointer;
+        width: 100%;
+        margin-top: 15px;
+    }
+
+
+    .login-card .btn-primary:hover {
+        background-color: #9c6644;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 0 #7f5539;
+    }
+
+    .login-card .btn-primary:active {
+        transform: translateY(2px);
+        box-shadow: 0 2px 0 #7f5539;
+    }
